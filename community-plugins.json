@@ -38694,5 +38694,14 @@
     "author": "Darren Zheng",
     "description": "Generate note titles via a local LLM (LMStudio by default; any OpenAI-compat server). Hotkey to title the current note; batch-rename timestamp notes. UI auto-localizes (English / 中文). - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "slow-coding/obsidian-llm-auto-title"
+  },
+  {
+    "id": "redcrumbs",
+    "name": "RedCrumbs",
+    "author": "neonoodles-ctrl",
+    "description": "Highlights the active file's parent folder and linked files in the File Explorer sidebar.",
+    "repo": "neonoodles-ctrl/redcrumbs",
+    "branch": "main"
   }
+
 ]
